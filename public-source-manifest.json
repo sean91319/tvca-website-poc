@@ -1,0 +1,228 @@
+{
+  "public_sources": {
+    "public/images/old-site-logo.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/home-logo.jpg",
+      "page": "https://www.tvca.org.tw/"
+    },
+    "public/images/badminton.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/639_350.jpg",
+      "page": "https://www.tvca.org.tw/"
+    },
+    "public/images/source/050fc066d5a821.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/01_%E6%9E%97%E6%AC%A3%E6%85%A7%E7%9B%A3%E4%BA%8B%E6%9C%83%E5%8F%AC%E9%9B%86%E4%BA%BA.webp",
+      "page": "about-3"
+    },
+    "public/images/source/05ddaf024d267b.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/0730-02.webp",
+      "page": "column50"
+    },
+    "public/images/source/0ca80fcf0d0f18.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/VICTOR-LOGO.webp",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/0f5c9c170a5d70.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%9E%97%E6%9D%9F%E7%8F%8A-3.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/12ffdfa73f8ed5.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/13_%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4_%E4%BD%9C%E7%87%B4%E7%A7%91%E6%8A%80.png",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/14ac89301addf1.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/04_%E9%9F%93%E5%9C%8B%E5%89%B5%E6%8A%95%E5%85%AC%E6%9C%83%E9%87%91%E5%AD%B8%E5%9D%87%E7%90%86%E4%BA%8B%E9%95%B7.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/1dc09f3c06294c.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%BC%B5%E6%83%85%E7%A6%8F.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/1ddfc569d827a4.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/imagetools2_edited_23.webp",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/232616628eb938.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%BB%83%E6%96%B0%E5%AF%8C.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/2452fcd5835689.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%88%AA%E5%9C%96+2026-03-17+21.06.55.png",
+      "page": "event-20260523-4"
+    },
+    "public/images/source/2762f5b4fff760.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%9D%8E%E8%B2%9E%E8%A7%80.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/2a6e03d56eddcf.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/07_%E7%9B%8A%E9%BC%8E%E5%89%B5%E6%8A%95-12_0.png",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/369f401d885ab7.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%83%AD%E5%A4%A7%E7%B6%93.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/39dd68ee8c136b.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/pic-0724-01.png",
+      "page": "invest-3"
+    },
+    "public/images/source/46f9b0ce41c80a.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/07_%E5%9C%8B%E7%99%BC%E6%9C%83%E4%B8%BB%E5%A7%94%E8%91%89%E4%BF%8A%E9%A1%AF.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/498d26898292bf.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/02_%E5%A4%A7%E5%90%88%E7%85%A7-470b1a24.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/4bdfebd08e2024.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/01_%E4%B8%BB%E8%BE%A6%E5%96%AE%E4%BD%8D_tvca.png",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/4c8815965f1f03.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%AD%AB%E6%85%B6%E9%8B%92.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/4e23eb938847e6.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/03_%E5%89%B5%E6%8A%95%E5%85%AC%E6%9C%83%E6%9A%A8%E7%A7%81%E5%8B%9F%E5%85%AC%E6%9C%83%E7%90%86%E4%BA%8B%E9%95%B7%E9%82%B1%E5%BE%B7%E6%88%90.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/54b8626ca37fec.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/-E8-A8-B1-E5-8D-9A-E5-96-84.png",
+      "page": "about-3"
+    },
+    "public/images/source/56dd3b8b37b937.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/03_%E6%9F%AF%E7%8E%B2%E5%AB%BB%E5%89%AF%E7%90%86%E4%BA%8B%E9%95%B7.webp",
+      "page": "about-3"
+    },
+    "public/images/source/6370322af1a876.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%91%A8%E4%BD%B3%E5%BE%B7.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/68a48a7b526e45.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/01_%E5%A4%A7%E5%90%88%E7%85%A7-3b0ad62d.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/6cf1a0d33fb401.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%88%AA%E5%9C%96+2026-03-17+21.05.09.png",
+      "page": "event-20260523-4"
+    },
+    "public/images/source/6e41913b09ff98.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/04_%E8%A9%B9%E5%BE%B7%E5%BC%98%E5%89%AF%E7%90%86%E4%BA%8B%E9%95%B7.webp",
+      "page": "about-3"
+    },
+    "public/images/source/6ffa3fbbb9c791.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/0216_%E4%B8%AD%E8%8F%AF%E9%96%8B%E7%99%BC%E8%B3%87%E6%9C%AC_Horz1_withoutCDFlogo-01.webp",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/73762446b27f81.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/05_%E6%97%A5%E6%9C%AC%E5%89%B5%E6%8A%95%E5%85%AC%E6%9C%83%E7%90%86%E4%BA%8B%E9%95%B7%E9%83%B7%E6%B2%BB%E5%8F%8B%E5%AD%9D.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/77e9eb5a916f24.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%96%AE%E9%9B%86%E5%9C%96119.png",
+      "page": "podcast"
+    },
+    "public/images/source/7810ff740b442b.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/20230718-sv-01.webp",
+      "page": "about-3"
+    },
+    "public/images/source/7b5acaf1750af3.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/06_AIT%E5%89%AF%E8%99%95%E9%95%B7%E6%A2%81%E5%87%B1%E9%9B%AF.jpg",
+      "page": "新聞-20260708"
+    },
+    "public/images/source/7c7381ea8d2475.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%99%B3%E6%80%A1%E5%90%9B.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/8165ed820ff925.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/appworks_%E5%8E%BB%E8%83%8C-1920w+%281%29.webp",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/842a2a4fd9b3bb.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%99%B3%E7%AB%8B%E5%9C%8B.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/87687ab4246f17.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%A7%B1%E7%A7%89%E6%AD%A3.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/8837c61252eeab.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/0525%E6%B5%81%E7%A8%8B%E5%9C%96.jpg",
+      "page": "invest-2"
+    },
+    "public/images/source/8daf25dbbc5804.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E8%91%89%E5%8A%9B%E8%AA%A0.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/8dbea843416a20.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/NFC-logo.jpg",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/9bfc0c86cce987.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/02_%E4%B8%BB%E8%BE%A6%E5%96%AE%E4%BD%8D_TPEA.png",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/a12b201a9ecd32.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E8%94%A3%E7%82%BA%E5%B3%B0.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/a206aacb95d897.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E4%BD%99%E5%AE%9B%E5%A6%82.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/a58987060960de.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%BB%83%E5%BD%A5%E7%94%B7.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/a8fb81525c1b8a.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%8F%B0%E6%96%B0%E5%89%B5%E6%8A%95_CMYK_%E4%B8%AD%E6%96%87_%E7%B0%A1%E7%A8%B1_0.png",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/b0cf4fdfd33972.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%B8%B8%E6%99%BA%E5%85%83.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/b373143b09bdda.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%BB%83%E6%96%87%E6%B6%BC.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/b44b866ee0f371.png": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%89%B5%E6%8A%95%E8%A6%96%E8%A7%9250.png",
+      "page": "column-00"
+    },
+    "public/images/source/bc13ee92ca5b7f.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%A6%96%E5%B8%AD%E5%89%B5%E6%8A%95LOGO-1920w+%281%29.webp",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/be328974a752cc.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/02_%E6%9E%97%E5%AE%87%E8%81%B2%E5%89%AF%E7%90%86%E4%BA%8B%E9%95%B7.webp",
+      "page": "about-3"
+    },
+    "public/images/source/bfc3783d4ca55b.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%AF%8C%E5%A0%85Logo.webp",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/c6e18a1b35f6f1.webp": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/denny.webp",
+      "page": "about-3"
+    },
+    "public/images/source/cc6a70584153f9.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%9C%8B%E7%A5%A8%E5%89%B5%E6%8A%95.jpg",
+      "page": "event-20260523-3"
+    },
+    "public/images/source/d68fb625e98a03.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%9D%8E%E5%9C%8B%E8%B1%AA.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/e0ff3fff7277f0.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E6%9E%97%E4%B8%96%E5%98%89.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/fb2675ff762fa9.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E9%AD%8F%E4%BB%81%E8%A3%95.jpg",
+      "page": "about-3"
+    },
+    "public/images/source/fbcbef6e85ebf6.jpg": {
+      "url": "https://irp.cdn-website.com/5be7ab08/dms3rep/multi/%E5%BC%B5%E5%96%AC%E7%BF%94.jpg",
+      "page": "about-3"
+    }
+  }
+}

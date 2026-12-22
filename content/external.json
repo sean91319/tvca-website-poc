@@ -1,0 +1,37 @@
+[
+  {
+    "id": "angel-site",
+    "title": "國發基金創業天使投資方案官方網站",
+    "path": "https://www.angelinvestment.org.tw/",
+    "group": "政府計畫",
+    "kind": "external"
+  },
+  {
+    "id": "startup",
+    "title": "創業綻放計畫",
+    "path": "https://startup.asvda.org.tw/",
+    "group": "政府計畫",
+    "kind": "external"
+  },
+  {
+    "id": "venturestar",
+    "title": "新北新創之星挑戰賽",
+    "path": "https://ntpc-venturestar.com.tw/",
+    "group": "政府計畫",
+    "kind": "external"
+  },
+  {
+    "id": "tiboost",
+    "title": "TiBOOST創新大步計畫",
+    "path": "https://asia-innovation-cup.tw/forum.html",
+    "group": "政府計畫",
+    "kind": "external"
+  },
+  {
+    "id": "listen",
+    "title": "創創燒收聽平台",
+    "path": "https://open.firstory.me/user/cl3k10tva02to01uicdc13m9r/platforms",
+    "group": "Podcast",
+    "kind": "external"
+  }
+]

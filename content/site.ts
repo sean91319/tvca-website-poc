@@ -26,8 +26,7 @@ export const groupPages = (group: string) => pages.filter(page => page.group ===
 export const navGroups = groups.slice(1).map(group => ({ name: group, pages: groupPages(group) }))
 export const headerNavGroups = navGroups.map(group => {
   if (group.name !== '政府計畫') return group
-  const programs = externals
-    .filter(page => page.group === group.name)
-    .map(page => page.id === 'angel-site' ? { ...page, title: '國發基金天使投資方案' } : page)
-  return { ...group, pages: programs }
+  const angelProgram = { ...findPage('programs'), title: '國家發展基金創業天使投資方案' }
+  const programs = externals.filter(page => page.group === group.name && page.id !== 'angel-site')
+  return { ...group, pages: [angelProgram, ...programs] }
 })

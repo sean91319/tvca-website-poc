@@ -24,3 +24,10 @@ export const groups = ['首頁','公會介紹','創投資訊','政府計畫','�
 export const findPage = (id: string) => pages.find(page => page.id === id)!
 export const groupPages = (group: string) => pages.filter(page => page.group === group && page.kind !== 'detail')
 export const navGroups = groups.slice(1).map(group => ({ name: group, pages: groupPages(group) }))
+export const headerNavGroups = navGroups.map(group => {
+  if (group.name !== '政府計畫') return group
+  const programs = externals
+    .filter(page => page.group === group.name)
+    .map(page => page.id === 'angel-site' ? { ...page, title: '國發基金天使投資方案' } : page)
+  return { ...group, pages: programs }
+})
